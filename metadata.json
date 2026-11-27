@@ -1,0 +1,6 @@
+{
+  "name": "Misión Tiempo",
+  "description": "Viaja a las 3 grandes eras históricas, resuelve desafíos reales y aprueba los quizzes de Ciencias Sociales 5° Grado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
